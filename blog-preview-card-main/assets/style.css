@@ -1,0 +1,88 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:"Figtree", sans-serif;
+    background-color: hsl(47, 88%, 63%);
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+.card{
+    background: hsl(0, 0%, 100%);
+    border-radius:10px;
+    border:1px solid hsl(0, 0%, 7%);
+    width:100%;
+    max-width:300px;
+    margin: 50px;
+    padding: 15px;
+    box-shadow: 8px 8px 0px hsl(0,0%,7%);
+}
+
+.card-content img{
+    width:100%;
+    height:auto;
+    border-radius:10px;
+}
+
+.card-content-texts button{
+    background: hsl(47, 88%, 63%);
+    color: hsl(0, 0%, 0%);
+    border: none;
+    font-weight:bold;
+    padding: 5px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top:15px;
+}
+
+.first-p{
+    font-size:0.8rem;
+    color: hsl(0, 0%, 0%);
+    font-weight:light;
+    margin-top:10px;
+}
+
+.card-content-texts h1{
+    font-size:1.30rem;
+    color: hsl(0, 0%, 0%);
+    margin-top:10px;
+    font-weight:bolder;
+    cursor:pointer;
+}
+
+.card-content-texts h1:hover{
+    color: hsl(47, 88%, 63%);
+}
+
+.second-p{
+    font-size:0.8rem;
+    color: hsl(0, 0%, 42%);
+    font-weight:light;
+    margin-top:10px;
+    line-height:1.1rem;
+}
+
+.author-info{
+    display:flex;
+    align-items:center;
+    margin-top:15px;
+}
+
+.author-info img{
+    width:30px;
+    height:30px;
+    border-radius:50%;
+    margin-right:10px;
+}
+
+.author-info p{
+    font-size:0.7rem;
+    font-weight:bolder;
+}
