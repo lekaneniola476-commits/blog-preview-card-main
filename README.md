@@ -29,7 +29,7 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: [solution URL](https://your-solution-url.com)
+- Solution URL: [solution URL](https://github.com/lekaneniola476-commits/blog-preview-card-main)
 - Live Site URL: [live site URL](https://lekaneniola476-commits.github.io/blog-preview-card-main/)
 
 ## My process
