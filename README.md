@@ -30,7 +30,7 @@ Users should be able to:
 ### Links
 
 - Solution URL: [solution URL](https://your-solution-url.com)
-- Live Site URL: [live site URL](https://your-live-site-url.com)
+- Live Site URL: [live site URL](https://lekaneniola476-commits.github.io/blog-preview-card-main/)
 
 ## My process
 
@@ -97,7 +97,7 @@ This helped me understand the concepts more deeply while still building the proj
 
 ## Author
 
-- Website - [Add your name here](https://www.your-site.com)
+- Website - [ENNY](https://lekaneniola476-commits.github.io/blog-preview-card-main/)
 - Frontend Mentor - [@lekaneniola476-commits](https://www.frontendmentor.io/profile/lekaneniola476-commits)
 - Twitter - [@rising476](https://x.com/rising476)
 
